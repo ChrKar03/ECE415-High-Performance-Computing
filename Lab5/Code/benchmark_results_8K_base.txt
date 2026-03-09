@@ -1,0 +1,55 @@
+================================================================================
+N-Body Simulation Benchmark Results
+================================================================================
+Date: Mon Jan  5 07:38:14 PM EET 2026
+Number of runs per executable: 2
+System Information:
+Linux csl-venus 6.8.0-87-generic #88-Ubuntu SMP PREEMPT_DYNAMIC Sat Oct 11 09:28:41 UTC 2025 x86_64 x86_64 x86_64 GNU/Linux
+
+GPU Information:
+Tesla K80, 470.256.02, 11441 MiB
+Tesla K80, 470.256.02, 11441 MiB
+Tesla K80, 470.256.02, 11441 MiB
+Tesla K80, 470.256.02, 11441 MiB
+
+================================================================================
+
+
+--------------------------------------------------------------------------------
+Executable: nbody_baseline
+Description: CPU Baseline (Sequential)
+--------------------------------------------------------------------------------
+
+Run 1:
+Found dataset: 32 systems of 8192 bodies.
+Running sequential CPU simulation for 32 systems...
+Total Time: 205.446 seconds
+Average Throughput: 0.209 Billion Interactions / second
+Final position of System 0, Body 0: -0.0001, 0.0001, -0.0000
+Final position of System 0, Body 1: 54.7339, 12.9526, 7.0495
+
+Run 2:
+Found dataset: 32 systems of 8192 bodies.
+Running sequential CPU simulation for 32 systems...
+Total Time: 204.910 seconds
+Average Throughput: 0.210 Billion Interactions / second
+Final position of System 0, Body 0: -0.0001, 0.0001, -0.0000
+Final position of System 0, Body 1: 54.7339, 12.9526, 7.0495
+
+Summary Statistics:
+  Successful runs: 2/2
+  Average Time: 205.178 seconds
+  Min Time: 204.910 seconds
+  Max Time: 205.446 seconds
+  Average Throughput: .209 Billion Interactions/second
+
+
+
+================================================================================
+Overall Summary
+================================================================================
+Total executables tested: 1
+Successful runs: 2
+Failed runs: 0
+Completion time: Mon Jan  5 07:45:04 PM EET 2026
+================================================================================

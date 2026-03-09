@@ -1,0 +1,87 @@
+================================================================================
+N-Body Simulation Benchmark Results
+================================================================================
+Date: Mon Jan  5 07:32:25 PM EET 2026
+Number of runs per executable: 6
+System Information:
+Linux csl-venus 6.8.0-87-generic #88-Ubuntu SMP PREEMPT_DYNAMIC Sat Oct 11 09:28:41 UTC 2025 x86_64 x86_64 x86_64 GNU/Linux
+
+GPU Information:
+Tesla K80, 470.256.02, 11441 MiB
+Tesla K80, 470.256.02, 11441 MiB
+Tesla K80, 470.256.02, 11441 MiB
+Tesla K80, 470.256.02, 11441 MiB
+
+================================================================================
+
+
+--------------------------------------------------------------------------------
+Executable: nbody_omp
+Description: CPU with OpenMP
+--------------------------------------------------------------------------------
+
+Run 1:
+Found dataset: 32 systems of 8192 bodies.
+Running sequential CPU simulation for 32 systems...
+Total Time: 12.064 seconds
+Average Throughput: 3.560 Billion Interactions / second
+Final position of System 0, Body 0: -0.0001, 0.0001, -0.0000
+Final position of System 0, Body 1: 54.7339, 12.9526, 7.0495
+
+Run 2:
+Found dataset: 32 systems of 8192 bodies.
+Running sequential CPU simulation for 32 systems...
+Total Time: 11.923 seconds
+Average Throughput: 3.602 Billion Interactions / second
+Final position of System 0, Body 0: -0.0001, 0.0001, -0.0000
+Final position of System 0, Body 1: 54.7339, 12.9526, 7.0495
+
+Run 3:
+Found dataset: 32 systems of 8192 bodies.
+Running sequential CPU simulation for 32 systems...
+Total Time: 11.971 seconds
+Average Throughput: 3.588 Billion Interactions / second
+Final position of System 0, Body 0: -0.0001, 0.0001, -0.0000
+Final position of System 0, Body 1: 54.7339, 12.9526, 7.0495
+
+Run 4:
+Found dataset: 32 systems of 8192 bodies.
+Running sequential CPU simulation for 32 systems...
+Total Time: 12.034 seconds
+Average Throughput: 3.569 Billion Interactions / second
+Final position of System 0, Body 0: -0.0001, 0.0001, -0.0000
+Final position of System 0, Body 1: 54.7339, 12.9526, 7.0495
+
+Run 5:
+Found dataset: 32 systems of 8192 bodies.
+Running sequential CPU simulation for 32 systems...
+Total Time: 12.035 seconds
+Average Throughput: 3.569 Billion Interactions / second
+Final position of System 0, Body 0: -0.0001, 0.0001, -0.0000
+Final position of System 0, Body 1: 54.7339, 12.9526, 7.0495
+
+Run 6:
+Found dataset: 32 systems of 8192 bodies.
+Running sequential CPU simulation for 32 systems...
+Total Time: 11.970 seconds
+Average Throughput: 3.588 Billion Interactions / second
+Final position of System 0, Body 0: -0.0001, 0.0001, -0.0000
+Final position of System 0, Body 1: 54.7339, 12.9526, 7.0495
+
+Summary Statistics:
+  Successful runs: 6/6
+  Average Time: 11.999 seconds
+  Min Time: 11.923 seconds
+  Max Time: 12.064 seconds
+  Average Throughput: 3.579 Billion Interactions/second
+
+
+
+================================================================================
+Overall Summary
+================================================================================
+Total executables tested: 1
+Successful runs: 6
+Failed runs: 0
+Completion time: Mon Jan  5 07:33:37 PM EET 2026
+================================================================================

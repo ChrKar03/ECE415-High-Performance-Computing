@@ -1,0 +1,770 @@
+================================================================================
+N-Body Simulation Benchmark Results
+================================================================================
+Date: Mon Jan  5 06:59:42 PM EET 2026
+Number of runs per executable: 10
+System Information:
+Linux csl-venus 6.8.0-87-generic #88-Ubuntu SMP PREEMPT_DYNAMIC Sat Oct 11 09:28:41 UTC 2025 x86_64 x86_64 x86_64 GNU/Linux
+
+GPU Information:
+Tesla K80, 470.256.02, 11441 MiB
+Tesla K80, 470.256.02, 11441 MiB
+Tesla K80, 470.256.02, 11441 MiB
+Tesla K80, 470.256.02, 11441 MiB
+
+================================================================================
+
+
+--------------------------------------------------------------------------------
+Executable: nbody_cuda_baseline
+Description: CUDA Baseline
+--------------------------------------------------------------------------------
+
+Run 1:
+Found dataset: 32 systems of 16384 bodies.
+Running parallel GPU simulation for 32 systems...
+Total Time: 5.661 seconds
+Average Throughput: 30.347 Billion Interactions / second
+Final position of System 0, Body 0: 0.0002, 0.0000, 0.0000
+Final position of System 0, Body 1: 370.5019, -62.1743, -1.6244
+
+Run 2:
+Found dataset: 32 systems of 16384 bodies.
+Running parallel GPU simulation for 32 systems...
+Total Time: 5.509 seconds
+Average Throughput: 31.188 Billion Interactions / second
+Final position of System 0, Body 0: 0.0002, 0.0000, 0.0000
+Final position of System 0, Body 1: 370.5019, -62.1743, -1.6244
+
+Run 3:
+Found dataset: 32 systems of 16384 bodies.
+Running parallel GPU simulation for 32 systems...
+Total Time: 5.542 seconds
+Average Throughput: 30.998 Billion Interactions / second
+Final position of System 0, Body 0: 0.0002, 0.0000, 0.0000
+Final position of System 0, Body 1: 370.5019, -62.1743, -1.6244
+
+Run 4:
+Found dataset: 32 systems of 16384 bodies.
+Running parallel GPU simulation for 32 systems...
+Total Time: 5.528 seconds
+Average Throughput: 31.078 Billion Interactions / second
+Final position of System 0, Body 0: 0.0002, 0.0000, 0.0000
+Final position of System 0, Body 1: 370.5019, -62.1743, -1.6244
+
+Run 5:
+Found dataset: 32 systems of 16384 bodies.
+Running parallel GPU simulation for 32 systems...
+Total Time: 5.542 seconds
+Average Throughput: 30.998 Billion Interactions / second
+Final position of System 0, Body 0: 0.0002, 0.0000, 0.0000
+Final position of System 0, Body 1: 370.5019, -62.1743, -1.6244
+
+Run 6:
+Found dataset: 32 systems of 16384 bodies.
+Running parallel GPU simulation for 32 systems...
+Total Time: 5.561 seconds
+Average Throughput: 30.892 Billion Interactions / second
+Final position of System 0, Body 0: 0.0002, 0.0000, 0.0000
+Final position of System 0, Body 1: 370.5019, -62.1743, -1.6244
+
+Run 7:
+Found dataset: 32 systems of 16384 bodies.
+Running parallel GPU simulation for 32 systems...
+Total Time: 5.544 seconds
+Average Throughput: 30.986 Billion Interactions / second
+Final position of System 0, Body 0: 0.0002, 0.0000, 0.0000
+Final position of System 0, Body 1: 370.5019, -62.1743, -1.6244
+
+Run 8:
+Found dataset: 32 systems of 16384 bodies.
+Running parallel GPU simulation for 32 systems...
+Total Time: 5.526 seconds
+Average Throughput: 31.089 Billion Interactions / second
+Final position of System 0, Body 0: 0.0002, 0.0000, 0.0000
+Final position of System 0, Body 1: 370.5019, -62.1743, -1.6244
+
+Run 9:
+Found dataset: 32 systems of 16384 bodies.
+Running parallel GPU simulation for 32 systems...
+Total Time: 5.551 seconds
+Average Throughput: 30.948 Billion Interactions / second
+Final position of System 0, Body 0: 0.0002, 0.0000, 0.0000
+Final position of System 0, Body 1: 370.5019, -62.1743, -1.6244
+
+Run 10:
+Found dataset: 32 systems of 16384 bodies.
+Running parallel GPU simulation for 32 systems...
+Total Time: 5.563 seconds
+Average Throughput: 30.882 Billion Interactions / second
+Final position of System 0, Body 0: 0.0002, 0.0000, 0.0000
+Final position of System 0, Body 1: 370.5019, -62.1743, -1.6244
+
+Summary Statistics:
+  Successful runs: 10/10
+  Average Time: 5.552 seconds
+  Min Time: 5.509 seconds
+  Max Time: 5.661 seconds
+  Average Throughput: 30.940 Billion Interactions/second
+
+
+--------------------------------------------------------------------------------
+Executable: nbody_cuda_step1_soa
+Description: CUDA Step 1: SoA Memory Layout
+--------------------------------------------------------------------------------
+
+Run 1:
+Found dataset: 32 systems of 16384 bodies.
+Running parallel GPU simulation for 32 systems...
+Total Time: 5.157 seconds
+Average Throughput: 33.312 Billion Interactions / second
+Final position of System 0, Body 0: 0.0002, 0.0000, 0.0000
+Final position of System 0, Body 1: 370.5019, -62.1743, -1.6244
+
+Run 2:
+Found dataset: 32 systems of 16384 bodies.
+Running parallel GPU simulation for 32 systems...
+Total Time: 5.156 seconds
+Average Throughput: 33.319 Billion Interactions / second
+Final position of System 0, Body 0: 0.0002, 0.0000, 0.0000
+Final position of System 0, Body 1: 370.5019, -62.1743, -1.6244
+
+Run 3:
+Found dataset: 32 systems of 16384 bodies.
+Running parallel GPU simulation for 32 systems...
+Total Time: 5.160 seconds
+Average Throughput: 33.296 Billion Interactions / second
+Final position of System 0, Body 0: 0.0002, 0.0000, 0.0000
+Final position of System 0, Body 1: 370.5019, -62.1743, -1.6244
+
+Run 4:
+Found dataset: 32 systems of 16384 bodies.
+Running parallel GPU simulation for 32 systems...
+Total Time: 5.190 seconds
+Average Throughput: 33.101 Billion Interactions / second
+Final position of System 0, Body 0: 0.0002, 0.0000, 0.0000
+Final position of System 0, Body 1: 370.5019, -62.1743, -1.6244
+
+Run 5:
+Found dataset: 32 systems of 16384 bodies.
+Running parallel GPU simulation for 32 systems...
+Total Time: 5.182 seconds
+Average Throughput: 33.156 Billion Interactions / second
+Final position of System 0, Body 0: 0.0002, 0.0000, 0.0000
+Final position of System 0, Body 1: 370.5019, -62.1743, -1.6244
+
+Run 6:
+Found dataset: 32 systems of 16384 bodies.
+Running parallel GPU simulation for 32 systems...
+Total Time: 5.180 seconds
+Average Throughput: 33.167 Billion Interactions / second
+Final position of System 0, Body 0: 0.0002, 0.0000, 0.0000
+Final position of System 0, Body 1: 370.5019, -62.1743, -1.6244
+
+Run 7:
+Found dataset: 32 systems of 16384 bodies.
+Running parallel GPU simulation for 32 systems...
+Total Time: 5.718 seconds
+Average Throughput: 30.048 Billion Interactions / second
+Final position of System 0, Body 0: 0.0002, 0.0000, 0.0000
+Final position of System 0, Body 1: 370.5019, -62.1743, -1.6244
+
+Run 8:
+Found dataset: 32 systems of 16384 bodies.
+Running parallel GPU simulation for 32 systems...
+Total Time: 5.234 seconds
+Average Throughput: 32.822 Billion Interactions / second
+Final position of System 0, Body 0: 0.0002, 0.0000, 0.0000
+Final position of System 0, Body 1: 370.5019, -62.1743, -1.6244
+
+Run 9:
+Found dataset: 32 systems of 16384 bodies.
+Running parallel GPU simulation for 32 systems...
+Total Time: 5.672 seconds
+Average Throughput: 30.289 Billion Interactions / second
+Final position of System 0, Body 0: 0.0002, 0.0000, 0.0000
+Final position of System 0, Body 1: 370.5019, -62.1743, -1.6244
+
+Run 10:
+Found dataset: 32 systems of 16384 bodies.
+Running parallel GPU simulation for 32 systems...
+Total Time: 5.199 seconds
+Average Throughput: 33.044 Billion Interactions / second
+Final position of System 0, Body 0: 0.0002, 0.0000, 0.0000
+Final position of System 0, Body 1: 370.5019, -62.1743, -1.6244
+
+Summary Statistics:
+  Successful runs: 10/10
+  Average Time: 5.284 seconds
+  Min Time: 5.156 seconds
+  Max Time: 5.718 seconds
+  Average Throughput: 32.555 Billion Interactions/second
+
+
+--------------------------------------------------------------------------------
+Executable: nbody_cuda_step2_unified
+Description: CUDA Step 2: + Unified Memory
+--------------------------------------------------------------------------------
+
+Run 1:
+Found dataset: 32 systems of 16384 bodies.
+Running parallel GPU simulation for 32 systems...
+Total Time: 5.033 seconds
+Average Throughput: 34.132 Billion Interactions / second
+Final position of System 0, Body 0: 0.0002, 0.0000, 0.0000
+Final position of System 0, Body 1: 370.5019, -62.1743, -1.6244
+
+Run 2:
+Found dataset: 32 systems of 16384 bodies.
+Running parallel GPU simulation for 32 systems...
+Total Time: 5.456 seconds
+Average Throughput: 31.490 Billion Interactions / second
+Final position of System 0, Body 0: 0.0002, 0.0000, 0.0000
+Final position of System 0, Body 1: 370.5019, -62.1743, -1.6244
+
+Run 3:
+Found dataset: 32 systems of 16384 bodies.
+Running parallel GPU simulation for 32 systems...
+Total Time: 5.057 seconds
+Average Throughput: 33.970 Billion Interactions / second
+Final position of System 0, Body 0: 0.0002, 0.0000, 0.0000
+Final position of System 0, Body 1: 370.5019, -62.1743, -1.6244
+
+Run 4:
+Found dataset: 32 systems of 16384 bodies.
+Running parallel GPU simulation for 32 systems...
+Total Time: 5.019 seconds
+Average Throughput: 34.232 Billion Interactions / second
+Final position of System 0, Body 0: 0.0002, 0.0000, 0.0000
+Final position of System 0, Body 1: 370.5019, -62.1743, -1.6244
+
+Run 5:
+Found dataset: 32 systems of 16384 bodies.
+Running parallel GPU simulation for 32 systems...
+Total Time: 5.021 seconds
+Average Throughput: 34.217 Billion Interactions / second
+Final position of System 0, Body 0: 0.0002, 0.0000, 0.0000
+Final position of System 0, Body 1: 370.5019, -62.1743, -1.6244
+
+Run 6:
+Found dataset: 32 systems of 16384 bodies.
+Running parallel GPU simulation for 32 systems...
+Total Time: 5.029 seconds
+Average Throughput: 34.163 Billion Interactions / second
+Final position of System 0, Body 0: 0.0002, 0.0000, 0.0000
+Final position of System 0, Body 1: 370.5019, -62.1743, -1.6244
+
+Run 7:
+Found dataset: 32 systems of 16384 bodies.
+Running parallel GPU simulation for 32 systems...
+Total Time: 5.035 seconds
+Average Throughput: 34.122 Billion Interactions / second
+Final position of System 0, Body 0: 0.0002, 0.0000, 0.0000
+Final position of System 0, Body 1: 370.5019, -62.1743, -1.6244
+
+Run 8:
+Found dataset: 32 systems of 16384 bodies.
+Running parallel GPU simulation for 32 systems...
+Total Time: 5.027 seconds
+Average Throughput: 34.174 Billion Interactions / second
+Final position of System 0, Body 0: 0.0002, 0.0000, 0.0000
+Final position of System 0, Body 1: 370.5019, -62.1743, -1.6244
+
+Run 9:
+Found dataset: 32 systems of 16384 bodies.
+Running parallel GPU simulation for 32 systems...
+Total Time: 5.038 seconds
+Average Throughput: 34.104 Billion Interactions / second
+Final position of System 0, Body 0: 0.0002, 0.0000, 0.0000
+Final position of System 0, Body 1: 370.5019, -62.1743, -1.6244
+
+Run 10:
+Found dataset: 32 systems of 16384 bodies.
+Running parallel GPU simulation for 32 systems...
+Total Time: 5.042 seconds
+Average Throughput: 34.071 Billion Interactions / second
+Final position of System 0, Body 0: 0.0002, 0.0000, 0.0000
+Final position of System 0, Body 1: 370.5019, -62.1743, -1.6244
+
+Summary Statistics:
+  Successful runs: 10/10
+  Average Time: 5.075 seconds
+  Min Time: 5.019 seconds
+  Max Time: 5.456 seconds
+  Average Throughput: 33.867 Billion Interactions/second
+
+
+--------------------------------------------------------------------------------
+Executable: nbody_cuda_step3_fusion
+Description: CUDA Step 3: + Kernel Fusion
+--------------------------------------------------------------------------------
+
+Run 1:
+Found dataset: 32 systems of 16384 bodies.
+Running parallel GPU simulation for 32 systems...
+Total Time: 4.976 seconds
+Average Throughput: 34.528 Billion Interactions / second
+Final position of System 0, Body 0: 0.0002, 0.0000, 0.0000
+Final position of System 0, Body 1: 370.5019, -62.1743, -1.6244
+
+Run 2:
+Found dataset: 32 systems of 16384 bodies.
+Running parallel GPU simulation for 32 systems...
+Total Time: 4.981 seconds
+Average Throughput: 34.492 Billion Interactions / second
+Final position of System 0, Body 0: 0.0002, 0.0000, 0.0000
+Final position of System 0, Body 1: 370.5019, -62.1743, -1.6244
+
+Run 3:
+Found dataset: 32 systems of 16384 bodies.
+Running parallel GPU simulation for 32 systems...
+Total Time: 4.978 seconds
+Average Throughput: 34.509 Billion Interactions / second
+Final position of System 0, Body 0: 0.0002, 0.0000, 0.0000
+Final position of System 0, Body 1: 370.5019, -62.1743, -1.6244
+
+Run 4:
+Found dataset: 32 systems of 16384 bodies.
+Running parallel GPU simulation for 32 systems...
+Total Time: 4.977 seconds
+Average Throughput: 34.517 Billion Interactions / second
+Final position of System 0, Body 0: 0.0002, 0.0000, 0.0000
+Final position of System 0, Body 1: 370.5019, -62.1743, -1.6244
+
+Run 5:
+Found dataset: 32 systems of 16384 bodies.
+Running parallel GPU simulation for 32 systems...
+Total Time: 4.984 seconds
+Average Throughput: 34.469 Billion Interactions / second
+Final position of System 0, Body 0: 0.0002, 0.0000, 0.0000
+Final position of System 0, Body 1: 370.5019, -62.1743, -1.6244
+
+Run 6:
+Found dataset: 32 systems of 16384 bodies.
+Running parallel GPU simulation for 32 systems...
+Total Time: 4.985 seconds
+Average Throughput: 34.465 Billion Interactions / second
+Final position of System 0, Body 0: 0.0002, 0.0000, 0.0000
+Final position of System 0, Body 1: 370.5019, -62.1743, -1.6244
+
+Run 7:
+Found dataset: 32 systems of 16384 bodies.
+Running parallel GPU simulation for 32 systems...
+Total Time: 4.981 seconds
+Average Throughput: 34.490 Billion Interactions / second
+Final position of System 0, Body 0: 0.0002, 0.0000, 0.0000
+Final position of System 0, Body 1: 370.5019, -62.1743, -1.6244
+
+Run 8:
+Found dataset: 32 systems of 16384 bodies.
+Running parallel GPU simulation for 32 systems...
+Total Time: 4.972 seconds
+Average Throughput: 34.557 Billion Interactions / second
+Final position of System 0, Body 0: 0.0002, 0.0000, 0.0000
+Final position of System 0, Body 1: 370.5019, -62.1743, -1.6244
+
+Run 9:
+Found dataset: 32 systems of 16384 bodies.
+Running parallel GPU simulation for 32 systems...
+Total Time: 4.968 seconds
+Average Throughput: 34.581 Billion Interactions / second
+Final position of System 0, Body 0: 0.0002, 0.0000, 0.0000
+Final position of System 0, Body 1: 370.5019, -62.1743, -1.6244
+
+Run 10:
+Found dataset: 32 systems of 16384 bodies.
+Running parallel GPU simulation for 32 systems...
+Total Time: 4.970 seconds
+Average Throughput: 34.568 Billion Interactions / second
+Final position of System 0, Body 0: 0.0002, 0.0000, 0.0000
+Final position of System 0, Body 1: 370.5019, -62.1743, -1.6244
+
+Summary Statistics:
+  Successful runs: 10/10
+  Average Time: 4.977 seconds
+  Min Time: 4.968 seconds
+  Max Time: 4.985 seconds
+  Average Throughput: 34.517 Billion Interactions/second
+
+
+--------------------------------------------------------------------------------
+Executable: nbody_cuda_step4_tiling
+Description: CUDA Step 4: + Shared Memory & Tiling
+--------------------------------------------------------------------------------
+
+Run 1:
+Found dataset: 32 systems of 16384 bodies.
+Running parallel GPU simulation for 32 systems...
+Total Time: 4.398 seconds
+Average Throughput: 39.063 Billion Interactions / second
+Final position of System 0, Body 0: -0.0002, -0.0000, -0.0000
+Final position of System 0, Body 1: 370.4978, -62.1746, -1.6227
+
+Run 2:
+Found dataset: 32 systems of 16384 bodies.
+Running parallel GPU simulation for 32 systems...
+Total Time: 4.398 seconds
+Average Throughput: 39.065 Billion Interactions / second
+Final position of System 0, Body 0: -0.0002, -0.0000, -0.0000
+Final position of System 0, Body 1: 370.4978, -62.1746, -1.6227
+
+Run 3:
+Found dataset: 32 systems of 16384 bodies.
+Running parallel GPU simulation for 32 systems...
+Total Time: 4.398 seconds
+Average Throughput: 39.066 Billion Interactions / second
+Final position of System 0, Body 0: -0.0002, -0.0000, -0.0000
+Final position of System 0, Body 1: 370.4978, -62.1746, -1.6227
+
+Run 4:
+Found dataset: 32 systems of 16384 bodies.
+Running parallel GPU simulation for 32 systems...
+Total Time: 4.391 seconds
+Average Throughput: 39.122 Billion Interactions / second
+Final position of System 0, Body 0: -0.0002, -0.0000, -0.0000
+Final position of System 0, Body 1: 370.4978, -62.1746, -1.6227
+
+Run 5:
+Found dataset: 32 systems of 16384 bodies.
+Running parallel GPU simulation for 32 systems...
+Total Time: 4.388 seconds
+Average Throughput: 39.154 Billion Interactions / second
+Final position of System 0, Body 0: -0.0002, -0.0000, -0.0000
+Final position of System 0, Body 1: 370.4978, -62.1746, -1.6227
+
+Run 6:
+Found dataset: 32 systems of 16384 bodies.
+Running parallel GPU simulation for 32 systems...
+Total Time: 4.390 seconds
+Average Throughput: 39.138 Billion Interactions / second
+Final position of System 0, Body 0: -0.0002, -0.0000, -0.0000
+Final position of System 0, Body 1: 370.4978, -62.1746, -1.6227
+
+Run 7:
+Found dataset: 32 systems of 16384 bodies.
+Running parallel GPU simulation for 32 systems...
+Total Time: 4.392 seconds
+Average Throughput: 39.115 Billion Interactions / second
+Final position of System 0, Body 0: -0.0002, -0.0000, -0.0000
+Final position of System 0, Body 1: 370.4978, -62.1746, -1.6227
+
+Run 8:
+Found dataset: 32 systems of 16384 bodies.
+Running parallel GPU simulation for 32 systems...
+Total Time: 4.387 seconds
+Average Throughput: 39.164 Billion Interactions / second
+Final position of System 0, Body 0: -0.0002, -0.0000, -0.0000
+Final position of System 0, Body 1: 370.4978, -62.1746, -1.6227
+
+Run 9:
+Found dataset: 32 systems of 16384 bodies.
+Running parallel GPU simulation for 32 systems...
+Total Time: 4.391 seconds
+Average Throughput: 39.129 Billion Interactions / second
+Final position of System 0, Body 0: -0.0002, -0.0000, -0.0000
+Final position of System 0, Body 1: 370.4978, -62.1746, -1.6227
+
+Run 10:
+Found dataset: 32 systems of 16384 bodies.
+Running parallel GPU simulation for 32 systems...
+Total Time: 4.388 seconds
+Average Throughput: 39.154 Billion Interactions / second
+Final position of System 0, Body 0: -0.0002, -0.0000, -0.0000
+Final position of System 0, Body 1: 370.4978, -62.1746, -1.6227
+
+Summary Statistics:
+  Successful runs: 10/10
+  Average Time: 4.392 seconds
+  Min Time: 4.387 seconds
+  Max Time: 4.398 seconds
+  Average Throughput: 39.117 Billion Interactions/second
+
+
+--------------------------------------------------------------------------------
+Executable: nbody_cuda_step5_streams
+Description: CUDA Step 5: + CUDA Streams
+--------------------------------------------------------------------------------
+
+Run 1:
+Found dataset: 32 systems of 16384 bodies.
+Running parallel GPU simulation for 32 systems...
+Total Time: 4.338 seconds
+Average Throughput: 39.603 Billion Interactions / second
+Final position of System 0, Body 0: -0.0002, -0.0000, -0.0000
+Final position of System 0, Body 1: 370.4978, -62.1746, -1.6227
+
+Run 2:
+Found dataset: 32 systems of 16384 bodies.
+Running parallel GPU simulation for 32 systems...
+Total Time: 4.328 seconds
+Average Throughput: 39.691 Billion Interactions / second
+Final position of System 0, Body 0: -0.0002, -0.0000, -0.0000
+Final position of System 0, Body 1: 370.4978, -62.1746, -1.6227
+
+Run 3:
+Found dataset: 32 systems of 16384 bodies.
+Running parallel GPU simulation for 32 systems...
+Total Time: 4.330 seconds
+Average Throughput: 39.678 Billion Interactions / second
+Final position of System 0, Body 0: -0.0002, -0.0000, -0.0000
+Final position of System 0, Body 1: 370.4978, -62.1746, -1.6227
+
+Run 4:
+Found dataset: 32 systems of 16384 bodies.
+Running parallel GPU simulation for 32 systems...
+Total Time: 4.324 seconds
+Average Throughput: 39.734 Billion Interactions / second
+Final position of System 0, Body 0: -0.0002, -0.0000, -0.0000
+Final position of System 0, Body 1: 370.4978, -62.1746, -1.6227
+
+Run 5:
+Found dataset: 32 systems of 16384 bodies.
+Running parallel GPU simulation for 32 systems...
+Total Time: 4.324 seconds
+Average Throughput: 39.734 Billion Interactions / second
+Final position of System 0, Body 0: -0.0002, -0.0000, -0.0000
+Final position of System 0, Body 1: 370.4978, -62.1746, -1.6227
+
+Run 6:
+Found dataset: 32 systems of 16384 bodies.
+Running parallel GPU simulation for 32 systems...
+Total Time: 4.322 seconds
+Average Throughput: 39.750 Billion Interactions / second
+Final position of System 0, Body 0: -0.0002, -0.0000, -0.0000
+Final position of System 0, Body 1: 370.4978, -62.1746, -1.6227
+
+Run 7:
+Found dataset: 32 systems of 16384 bodies.
+Running parallel GPU simulation for 32 systems...
+Total Time: 4.319 seconds
+Average Throughput: 39.774 Billion Interactions / second
+Final position of System 0, Body 0: -0.0002, -0.0000, -0.0000
+Final position of System 0, Body 1: 370.4978, -62.1746, -1.6227
+
+Run 8:
+Found dataset: 32 systems of 16384 bodies.
+Running parallel GPU simulation for 32 systems...
+Total Time: 4.326 seconds
+Average Throughput: 39.714 Billion Interactions / second
+Final position of System 0, Body 0: -0.0002, -0.0000, -0.0000
+Final position of System 0, Body 1: 370.4978, -62.1746, -1.6227
+
+Run 9:
+Found dataset: 32 systems of 16384 bodies.
+Running parallel GPU simulation for 32 systems...
+Total Time: 4.326 seconds
+Average Throughput: 39.712 Billion Interactions / second
+Final position of System 0, Body 0: -0.0002, -0.0000, -0.0000
+Final position of System 0, Body 1: 370.4978, -62.1746, -1.6227
+
+Run 10:
+Found dataset: 32 systems of 16384 bodies.
+Running parallel GPU simulation for 32 systems...
+Total Time: 4.321 seconds
+Average Throughput: 39.762 Billion Interactions / second
+Final position of System 0, Body 0: -0.0002, -0.0000, -0.0000
+Final position of System 0, Body 1: 370.4978, -62.1746, -1.6227
+
+Summary Statistics:
+  Successful runs: 10/10
+  Average Time: 4.325 seconds
+  Min Time: 4.319 seconds
+  Max Time: 4.338 seconds
+  Average Throughput: 39.715 Billion Interactions/second
+
+
+--------------------------------------------------------------------------------
+Executable: nbody_cuda_step6_fast_math
+Description: CUDA Step 6: + Fast Math
+--------------------------------------------------------------------------------
+
+Run 1:
+Found dataset: 32 systems of 16384 bodies.
+Running parallel GPU simulation for 32 systems...
+Total Time: 1.942 seconds
+Average Throughput: 88.463 Billion Interactions / second
+Final position of System 0, Body 0: -0.0002, -0.0000, -0.0000
+Final position of System 0, Body 1: 370.4978, -62.1746, -1.6227
+
+Run 2:
+Found dataset: 32 systems of 16384 bodies.
+Running parallel GPU simulation for 32 systems...
+Total Time: 1.948 seconds
+Average Throughput: 88.181 Billion Interactions / second
+Final position of System 0, Body 0: -0.0002, -0.0000, -0.0000
+Final position of System 0, Body 1: 370.4978, -62.1746, -1.6227
+
+Run 3:
+Found dataset: 32 systems of 16384 bodies.
+Running parallel GPU simulation for 32 systems...
+Total Time: 1.955 seconds
+Average Throughput: 87.890 Billion Interactions / second
+Final position of System 0, Body 0: -0.0002, -0.0000, -0.0000
+Final position of System 0, Body 1: 370.4978, -62.1746, -1.6227
+
+Run 4:
+Found dataset: 32 systems of 16384 bodies.
+Running parallel GPU simulation for 32 systems...
+Total Time: 1.968 seconds
+Average Throughput: 87.310 Billion Interactions / second
+Final position of System 0, Body 0: -0.0002, -0.0000, -0.0000
+Final position of System 0, Body 1: 370.4978, -62.1746, -1.6227
+
+Run 5:
+Found dataset: 32 systems of 16384 bodies.
+Running parallel GPU simulation for 32 systems...
+Total Time: 1.966 seconds
+Average Throughput: 87.379 Billion Interactions / second
+Final position of System 0, Body 0: -0.0002, -0.0000, -0.0000
+Final position of System 0, Body 1: 370.4978, -62.1746, -1.6227
+
+Run 6:
+Found dataset: 32 systems of 16384 bodies.
+Running parallel GPU simulation for 32 systems...
+Total Time: 1.962 seconds
+Average Throughput: 87.563 Billion Interactions / second
+Final position of System 0, Body 0: -0.0002, -0.0000, -0.0000
+Final position of System 0, Body 1: 370.4978, -62.1746, -1.6227
+
+Run 7:
+Found dataset: 32 systems of 16384 bodies.
+Running parallel GPU simulation for 32 systems...
+Total Time: 1.954 seconds
+Average Throughput: 87.905 Billion Interactions / second
+Final position of System 0, Body 0: -0.0002, -0.0000, -0.0000
+Final position of System 0, Body 1: 370.4978, -62.1746, -1.6227
+
+Run 8:
+Found dataset: 32 systems of 16384 bodies.
+Running parallel GPU simulation for 32 systems...
+Total Time: 1.961 seconds
+Average Throughput: 87.596 Billion Interactions / second
+Final position of System 0, Body 0: -0.0002, -0.0000, -0.0000
+Final position of System 0, Body 1: 370.4978, -62.1746, -1.6227
+
+Run 9:
+Found dataset: 32 systems of 16384 bodies.
+Running parallel GPU simulation for 32 systems...
+Total Time: 1.957 seconds
+Average Throughput: 87.790 Billion Interactions / second
+Final position of System 0, Body 0: -0.0002, -0.0000, -0.0000
+Final position of System 0, Body 1: 370.4978, -62.1746, -1.6227
+
+Run 10:
+Found dataset: 32 systems of 16384 bodies.
+Running parallel GPU simulation for 32 systems...
+Total Time: 1.955 seconds
+Average Throughput: 87.868 Billion Interactions / second
+Final position of System 0, Body 0: -0.0002, -0.0000, -0.0000
+Final position of System 0, Body 1: 370.4978, -62.1746, -1.6227
+
+Summary Statistics:
+  Successful runs: 10/10
+  Average Time: 1.956 seconds
+  Min Time: 1.942 seconds
+  Max Time: 1.968 seconds
+  Average Throughput: 87.794 Billion Interactions/second
+
+
+--------------------------------------------------------------------------------
+Executable: nbody_cuda_step7_unroll
+Description: CUDA Step 7: + Loop Unrolling
+--------------------------------------------------------------------------------
+
+Run 1:
+Found dataset: 32 systems of 16384 bodies.
+Running parallel GPU simulation for 32 systems...
+Total Time: 1.705 seconds
+Average Throughput: 100.789 Billion Interactions / second
+Final position of System 0, Body 0: -0.0002, -0.0000, -0.0000
+Final position of System 0, Body 1: 370.4978, -62.1746, -1.6227
+
+Run 2:
+Found dataset: 32 systems of 16384 bodies.
+Running parallel GPU simulation for 32 systems...
+Total Time: 1.716 seconds
+Average Throughput: 100.134 Billion Interactions / second
+Final position of System 0, Body 0: -0.0002, -0.0000, -0.0000
+Final position of System 0, Body 1: 370.4978, -62.1746, -1.6227
+
+Run 3:
+Found dataset: 32 systems of 16384 bodies.
+Running parallel GPU simulation for 32 systems...
+Total Time: 1.696 seconds
+Average Throughput: 101.280 Billion Interactions / second
+Final position of System 0, Body 0: -0.0002, -0.0000, -0.0000
+Final position of System 0, Body 1: 370.4978, -62.1746, -1.6227
+
+Run 4:
+Found dataset: 32 systems of 16384 bodies.
+Running parallel GPU simulation for 32 systems...
+Total Time: 1.711 seconds
+Average Throughput: 100.397 Billion Interactions / second
+Final position of System 0, Body 0: -0.0002, -0.0000, -0.0000
+Final position of System 0, Body 1: 370.4978, -62.1746, -1.6227
+
+Run 5:
+Found dataset: 32 systems of 16384 bodies.
+Running parallel GPU simulation for 32 systems...
+Total Time: 1.711 seconds
+Average Throughput: 100.400 Billion Interactions / second
+Final position of System 0, Body 0: -0.0002, -0.0000, -0.0000
+Final position of System 0, Body 1: 370.4978, -62.1746, -1.6227
+
+Run 6:
+Found dataset: 32 systems of 16384 bodies.
+Running parallel GPU simulation for 32 systems...
+Total Time: 1.696 seconds
+Average Throughput: 101.307 Billion Interactions / second
+Final position of System 0, Body 0: -0.0002, -0.0000, -0.0000
+Final position of System 0, Body 1: 370.4978, -62.1746, -1.6227
+
+Run 7:
+Found dataset: 32 systems of 16384 bodies.
+Running parallel GPU simulation for 32 systems...
+Total Time: 1.714 seconds
+Average Throughput: 100.248 Billion Interactions / second
+Final position of System 0, Body 0: -0.0002, -0.0000, -0.0000
+Final position of System 0, Body 1: 370.4978, -62.1746, -1.6227
+
+Run 8:
+Found dataset: 32 systems of 16384 bodies.
+Running parallel GPU simulation for 32 systems...
+Total Time: 1.707 seconds
+Average Throughput: 100.645 Billion Interactions / second
+Final position of System 0, Body 0: -0.0002, -0.0000, -0.0000
+Final position of System 0, Body 1: 370.4978, -62.1746, -1.6227
+
+Run 9:
+Found dataset: 32 systems of 16384 bodies.
+Running parallel GPU simulation for 32 systems...
+Total Time: 1.709 seconds
+Average Throughput: 100.539 Billion Interactions / second
+Final position of System 0, Body 0: -0.0002, -0.0000, -0.0000
+Final position of System 0, Body 1: 370.4978, -62.1746, -1.6227
+
+Run 10:
+Found dataset: 32 systems of 16384 bodies.
+Running parallel GPU simulation for 32 systems...
+Total Time: 1.713 seconds
+Average Throughput: 100.307 Billion Interactions / second
+Final position of System 0, Body 0: -0.0002, -0.0000, -0.0000
+Final position of System 0, Body 1: 370.4978, -62.1746, -1.6227
+
+Summary Statistics:
+  Successful runs: 10/10
+  Average Time: 1.707 seconds
+  Min Time: 1.696 seconds
+  Max Time: 1.716 seconds
+  Average Throughput: 100.604 Billion Interactions/second
+
+
+
+================================================================================
+Overall Summary
+================================================================================
+Total executables tested: 8
+Successful runs: 80
+Failed runs: 0
+Completion time: Mon Jan  5 07:05:32 PM EET 2026
+================================================================================
